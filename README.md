@@ -13,6 +13,16 @@
   Passionate about clean code and system architecture.
 </p>
 
+<!-- 🤝 Contribution & Commitment -->
+<h2 align="center" style="font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; color:#2A2D43; letter-spacing:0.05em; font-weight:600;">
+  🤝 CONTRIBUTION & COMMITMENT
+</h2>
+
+<p align="center" style="font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; color:#4A4E69; line-height:1.8;">
+  <strong>My Contribution:</strong> Building practical full-stack projects, reusable components, and accessible solutions.<br>
+  <strong>My Commitment:</strong> Writing maintainable code, learning continuously, and collaborating reliably to deliver real value.
+</p>
+
 <!-- 🧠 Architecture Mindset -->
 <p align="center" style="margin-top:10px; font-family: 'Segoe UI', system-ui; color:#6C6F8A;">
   Emphasizing <strong>modular design</strong>, <strong>scalable architecture</strong>, and
